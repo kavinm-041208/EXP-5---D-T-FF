@@ -1,5 +1,7 @@
 # EXP-5-DFF-TFF
 # Design and Verification of D Flip-Flop and T Flip-Flop
+## NAME: RITHIKA PRIYADHARSHINI
+## DATE:28/10/2026
 ## Aim
 To design and verify a D Flip-Flop and a T Flip-Flop using Verilog HDL, and to observe their behaviour using a testbench and VCD waveform.
 ## Theory / Synopsis
@@ -78,6 +80,7 @@ Q(next) = T ⊕ Q   (T Flip-Flop)
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 **## Output**
+<img width="1600" height="838" alt="WhatsApp Image 2026-12-10 at 8 22 33 PM (2)" src="https://github.com/user-attachments/assets/0f7719f7-1713-4fc3-a177-a26b58013946" />
 
 
 ## Viva-Voce Questions
